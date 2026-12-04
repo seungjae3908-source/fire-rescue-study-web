@@ -1,6 +1,6 @@
 {
   "version": "119-official-monitor-snapshot-v1",
-  "generatedAt": "2026-12-03T19:34:47.616Z",
+  "generatedAt": "2026-12-04T10:17:06.821Z",
   "targetExamYear": 2027,
   "baselineYear": 2026,
   "officialOnly": true,
@@ -90,27 +90,6 @@
     {
       "sourceId": "gosi-fire",
       "sourceLabel": "국가공무원 채용시스템 · 소방청",
-      "title": "(2026) 채용시스템 변경(소방청 인터넷 원서접수시스템 → 국가공무원채용시스템) 관련 주요 질의응답",
-      "publishedAt": "",
-      "url": "https://gongmuwon.gosi.kr/spcsv/indexMain3.do",
-      "kind": "exam_policy",
-      "meaningful": true,
-      "reviewRequired": true,
-      "targetYearMatch": false,
-      "baselineYearMatch": true,
-      "explicitYear": 2026,
-      "noticeYear": 2026,
-      "notificationEligible": false,
-      "id": "bf93be7c1723157418f55d7a",
-      "fingerprint": "6a2c0f40cf688eb494bf",
-      "detailEligible": false,
-      "changeState": "same",
-      "previousFingerprint": "",
-      "changeSummary": []
-    },
-    {
-      "sourceId": "gosi-fire",
-      "sourceLabel": "국가공무원 채용시스템 · 소방청",
       "title": "2025년 소방공무원 채용시험 시행계획 공고",
       "publishedAt": "",
       "url": "https://gongmuwon.gosi.kr/spcsv/indexMain3.do",
@@ -168,6 +147,27 @@
       "fingerprint": "4517ab46374548b336d8",
       "detailEligible": false,
       "changeState": "same",
+      "previousFingerprint": "",
+      "changeSummary": []
+    },
+    {
+      "sourceId": "gosi-fire",
+      "sourceLabel": "국가공무원 채용시스템 · 소방청",
+      "title": "2027년 소방공무원 채용시험 일정 사전 공고",
+      "publishedAt": "",
+      "url": "https://gongmuwon.gosi.kr/spcsv/indexMain3.do",
+      "kind": "recruitment_notice",
+      "meaningful": true,
+      "reviewRequired": false,
+      "targetYearMatch": true,
+      "baselineYearMatch": false,
+      "explicitYear": 2027,
+      "noticeYear": 2027,
+      "notificationEligible": true,
+      "id": "a5ef7d2fd2ed78885052aee1",
+      "fingerprint": "67335b6dcb419c1cb2b7",
+      "detailEligible": false,
+      "changeState": "new",
       "previousFingerprint": "",
       "changeSummary": []
     },
@@ -259,12 +259,14 @@
   "degraded": true,
   "preservedLastGood": false,
   "notificationSuppressed": false,
-  "lastAttemptAt": "2026-12-03T19:34:47.616Z",
-  "lastSuccessfulAt": "2026-12-03T19:34:47.616Z",
+  "lastAttemptAt": "2026-12-04T10:17:06.821Z",
+  "lastSuccessfulAt": "2026-12-04T10:17:06.821Z",
   "delta": {
-    "newIds": [],
+    "newIds": [
+      "a5ef7d2fd2ed78885052aee1"
+    ],
     "updatedIds": [],
-    "newCount": 0,
+    "newCount": 1,
     "updatedCount": 0
   }
 }
