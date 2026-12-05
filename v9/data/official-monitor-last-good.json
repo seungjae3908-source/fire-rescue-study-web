@@ -1,6 +1,6 @@
 {
   "version": "119-official-monitor-snapshot-v1",
-  "generatedAt": "2026-12-04T19:15:05.377Z",
+  "generatedAt": "2026-12-05T01:54:46.081Z",
   "targetExamYear": 2027,
   "baselineYear": 2026,
   "officialOnly": true,
@@ -335,7 +335,7 @@
       "id": "a5ef7d2fd2ed78885052aee1",
       "fingerprint": "67335b6dcb419c1cb2b7",
       "detailEligible": false,
-      "changeState": "new",
+      "changeState": "same",
       "previousFingerprint": "",
       "changeSummary": []
     },
@@ -427,14 +427,12 @@
   "degraded": false,
   "preservedLastGood": false,
   "notificationSuppressed": false,
-  "lastAttemptAt": "2026-12-04T19:15:05.377Z",
-  "lastSuccessfulAt": "2026-12-04T19:15:05.377Z",
+  "lastAttemptAt": "2026-12-05T01:54:46.081Z",
+  "lastSuccessfulAt": "2026-12-05T01:54:46.081Z",
   "delta": {
-    "newIds": [
-      "a5ef7d2fd2ed78885052aee1"
-    ],
+    "newIds": [],
     "updatedIds": [],
-    "newCount": 1,
+    "newCount": 0,
     "updatedCount": 0
   }
 }
