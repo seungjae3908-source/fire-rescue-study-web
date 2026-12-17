@@ -1,6 +1,6 @@
 {
   "version": "119-official-monitor-snapshot-v1",
-  "generatedAt": "2026-12-17T13:18:44.157Z",
+  "generatedAt": "2026-12-17T19:04:20.633Z",
   "targetExamYear": 2027,
   "baselineYear": 2026,
   "officialOnly": true,
@@ -65,24 +65,24 @@
       "id": "nfsa-notice",
       "label": "중앙소방학교 고시·공고",
       "required": false,
-      "ok": true,
-      "pagesOk": 1,
-      "status": "ok",
-      "error": "",
-      "errorCode": "",
-      "errorUrl": "",
+      "ok": false,
+      "pagesOk": 0,
+      "status": "error",
+      "error": "20: This operation was aborted",
+      "errorCode": "20",
+      "errorUrl": "https://www.nfa.go.kr/nfsa/news/0011/job/?pageIdx=1",
       "fallbackUsed": false
     },
     {
       "id": "nfsa-materials",
       "label": "중앙소방학교 공식교재",
       "required": false,
-      "ok": true,
-      "pagesOk": 1,
-      "status": "ok",
-      "error": "",
-      "errorCode": "",
-      "errorUrl": "",
+      "ok": false,
+      "pagesOk": 0,
+      "status": "error",
+      "error": "20: This operation was aborted",
+      "errorCode": "20",
+      "errorUrl": "https://www.nfa.go.kr/nfsa/releaseinformation/archive/materials/",
       "fallbackUsed": false
     }
   ],
@@ -427,7 +427,7 @@
   "degraded": true,
   "preservedLastGood": true,
   "notificationSuppressed": true,
-  "lastAttemptAt": "2026-12-17T13:18:44.157Z",
+  "lastAttemptAt": "2026-12-17T19:04:20.633Z",
   "lastSuccessfulAt": "2026-12-14T15:46:11.879Z",
   "delta": {
     "newIds": [],
@@ -435,5 +435,5 @@
     "newCount": 0,
     "updatedCount": 0
   },
-  "liveItemCount": 8
+  "liveItemCount": 0
 }
