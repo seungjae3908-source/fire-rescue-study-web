@@ -1,11 +1,11 @@
 {
   "version": "119-official-monitor-health-v1",
-  "generatedAt": "2026-12-20T06:29:28.129Z",
+  "generatedAt": "2026-12-20T13:27:47.499Z",
   "healthy": true,
   "coverageComplete": false,
   "degraded": true,
   "preservedLastGood": false,
-  "lastSuccessfulAt": "2026-12-20T06:29:28.129Z",
+  "lastSuccessfulAt": "2026-12-20T13:27:47.499Z",
   "sourceStatus": [
     {
       "id": "gosi-fire",

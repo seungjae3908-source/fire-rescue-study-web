@@ -1,6 +1,6 @@
 {
   "version": "119-official-monitor-snapshot-v1",
-  "generatedAt": "2026-12-20T06:29:28.129Z",
+  "generatedAt": "2026-12-20T13:27:47.499Z",
   "targetExamYear": 2027,
   "baselineYear": 2026,
   "officialOnly": true,
@@ -112,8 +112,8 @@
   "degraded": true,
   "preservedLastGood": false,
   "notificationSuppressed": false,
-  "lastAttemptAt": "2026-12-20T06:29:28.129Z",
-  "lastSuccessfulAt": "2026-12-20T06:29:28.129Z",
+  "lastAttemptAt": "2026-12-20T13:27:47.499Z",
+  "lastSuccessfulAt": "2026-12-20T13:27:47.499Z",
   "delta": {
     "newIds": [],
     "updatedIds": [],
