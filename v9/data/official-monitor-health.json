@@ -1,11 +1,11 @@
 {
   "version": "119-official-monitor-health-v1",
-  "generatedAt": "2026-12-22T09:02:32.487Z",
+  "generatedAt": "2026-12-22T16:53:32.111Z",
   "healthy": true,
-  "coverageComplete": true,
-  "degraded": false,
+  "coverageComplete": false,
+  "degraded": true,
   "preservedLastGood": false,
-  "lastSuccessfulAt": "2026-12-22T09:02:32.487Z",
+  "lastSuccessfulAt": "2026-12-22T16:53:32.111Z",
   "sourceStatus": [
     {
       "id": "gosi-fire",
@@ -23,28 +23,28 @@
       "id": "nfsa-notice",
       "label": "중앙소방학교 고시·공고",
       "required": false,
-      "ok": true,
-      "pagesOk": 1,
-      "status": "ok",
-      "error": "",
-      "errorCode": "",
-      "errorUrl": "",
+      "ok": false,
+      "pagesOk": 0,
+      "status": "error",
+      "error": "WAF_CHALLENGE: OFFICIAL_SITE_WAF_CHALLENGE",
+      "errorCode": "WAF_CHALLENGE",
+      "errorUrl": "https://www.nfa.go.kr/nfsa/news/0011/job/?pageIdx=1",
       "fallbackUsed": false
     },
     {
       "id": "nfsa-materials",
       "label": "중앙소방학교 공식교재",
       "required": false,
-      "ok": true,
-      "pagesOk": 1,
-      "status": "ok",
-      "error": "",
-      "errorCode": "",
-      "errorUrl": "",
+      "ok": false,
+      "pagesOk": 0,
+      "status": "error",
+      "error": "WAF_CHALLENGE: OFFICIAL_SITE_WAF_CHALLENGE",
+      "errorCode": "WAF_CHALLENGE",
+      "errorUrl": "https://www.nfa.go.kr/nfsa/releaseinformation/archive/materials/",
       "fallbackUsed": false
     }
   ],
-  "liveItems": 9,
+  "liveItems": 1,
   "targetYear": 1,
-  "reviewRequired": 8
+  "reviewRequired": 0
 }
